@@ -1,0 +1,321 @@
+@media only screen and (min-width:360px) and (max-width:410px) {
+
+    .navbar-brand img {
+        height: 30%;
+        width: 30%;
+    }
+
+    .navbar-toggler img {
+        outline: none;
+        height: 20px;
+        margin-left: 300px;
+    }
+
+    .collapse {
+        background-color: transparent;
+        margin-left: -30px;
+    }
+
+    .collapse .navbar-nav .nav-link {
+        font-size: 15px;
+    }
+
+    .navbar .navbar-toggler {
+        border: none;
+    }
+
+
+    /* ----------------------------main page---------------------------- */
+    .main {
+        padding: 40px 0px;
+        text-align: center;
+    }
+
+    .main .main-heading {
+        font-size: 30px;
+        text-shadow: 0 0 5px rgb(2, 0, 7);
+    }
+
+    .main .main-para {
+        font-size: 25px;
+    }
+
+    .main-btn {
+        border-radius: 10px;
+        text-decoration: none;
+        border: 3px solid rgb(247, 246, 246);
+        padding: 6px 15px;
+        color: rgb(230, 224, 224);
+        transition: .5s;
+
+    }
+
+    .main-btn:hover {
+        color: white;
+        background-color: rgb(168, 168, 171);
+    }
+
+    /* ---------------------------about--------------------------- */
+    .about {
+        margin: 0px 10px;
+        padding: 10px;
+        border-radius: 5px;
+        box-shadow: 0 0 5px;
+    }
+
+    .about p {
+        text-align: justify;
+        margin: 20px 40px;
+    }
+
+    .about-btn {
+        border-radius: 10px;
+        text-decoration: none;
+        border: 3px solid rgb(247, 246, 246);
+        padding: 6px 15px;
+        color: rgb(229, 226, 226);
+        transition: .5s;
+        margin: 50px 33%;
+
+    }
+
+    .about-btn:hover {
+        color: white;
+        background-color: rgb(168, 168, 171);
+    }
+
+    .about-image {
+        margin-top: 30px !important;
+    }
+
+    .about-image img {
+        box-shadow: 0 0 20px#6d4202;
+        height: 300px;
+        width: 100%;
+        border-radius: 5px;
+    }
+
+
+    /* ---------------------------Services--------------------------- */
+    .services {
+        margin: 5px;
+        padding: 10px;
+        border-radius: 5px;
+        box-shadow: 0 0 5px #6d4202;
+    }
+
+    .services p {
+        text-align: center;
+        margin: 20px 40px;
+    }
+
+    .services-box {
+        padding: 10px 0px;
+        display: flex;
+        width: 100%;
+        box-shadow: 0 0 5px #6d4202;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .services-box .box {
+        padding: 5px;
+        text-align: center;
+        width: 80%;
+        background-color: transparent;
+    }
+
+    .services-box .box .image {
+        height: 200px;
+        /* border:1px solid #6d420283 ; */
+    }
+
+    .services-box .box img {
+        height: 195px;
+        box-shadow: 0 0 5px #6d4202;
+    }
+
+    .services-box .box img:hover {
+        height: 198px;
+    }
+
+    .services-box .box h2 {
+        text-align: center;
+    }
+
+    .services-box .box p {
+        text-align: justify;
+        padding: 0px !important;
+    }
+
+    .services-box .box .service-btn {
+        border-radius: 10px;
+        text-decoration: none;
+        border: 3px solid rgb(247, 246, 246);
+        padding: 6px 15px;
+        color: rgb(229, 226, 226);
+        transition: .5s;
+        margin: 0px 28%;
+        margin-bottom: 10px;
+    }
+
+    .services-box .box .service-btn:hover {
+        color: white;
+        background-color: rgb(168, 168, 171);
+    }
+
+    /* -----------------------------booking page----------------------------- */
+    #navbar1 {
+        position: relative;
+        height: 800px;
+        background: url("/img/slider/slider1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    #navbar1 .navbar-brand {
+        position: absolute;
+        top: -10px;
+        left: 5%;
+    }
+
+    #navbar1 .booking .navbar-brand img {
+        height: 80px !important;
+        width: 80px;
+        mix-blend-mode: color-burn;
+    }
+
+    #navbar1 .navbar-toggler img {
+        height: 20px;
+        margin-left: 220px;
+        margin-top: 15px;
+        mix-blend-mode: color-burn;
+    }
+
+    #navbar1 .collapse {
+        transition: .5s;
+        background-color: transparent;
+        margin-left: -120px !important;
+        margin-top: 50px !important;
+    }
+
+    .booking {
+        width: 50% !important;
+        margin-left: 100px !important;
+    }
+
+    .booking .collapse {
+        background-color: transparent !important;
+
+    }
+
+    .booking .collapse .nav-link {
+        color: rgb(81, 81, 81);
+        font-weight: bold;
+    }
+
+    .booking-form {
+        position: absolute;
+        width: 73% !important;
+        top: 600px;
+        left: 100px;
+        padding: 10px;
+    }
+
+    .booking-form form {
+        display: flex !important;
+        /* justify-content: center; */
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .booking-form form input,
+    select {
+        background-color: #2a190161;
+        color: rgb(246, 245, 245);
+        border: 1px solid;
+        width: 100%;
+        height: 50%;
+    }
+
+    .booking-form form .form-btn {
+        position: absolute;
+        padding: 2px 0px;
+        right: 60px;
+        top: 87px;
+        background-color: #2a1901;
+        width: 10%;
+        height: 20%;
+    }
+
+    .booking-form form .form-btn:hover {
+        background-color: transparent;
+    }
+
+    /* -----------------------------about page----------------------------- */
+    #navbar2 {
+        width: 100%;
+        position: relative;
+        height: 600px;
+        background: url("/img/about/bed.png");
+    }
+
+    #navbar2 .navbar-brand {
+        position: absolute;
+        top: -10px;
+        left: 5%;
+    }
+
+    #navbar2 .about1 .navbar-brand img {
+        height: 80px !important;
+        width: 80px;
+        mix-blend-mode: color-burn;
+    }
+
+    #navbar2 .navbar-toggler img {
+        height: 20px;
+        margin-left: 330px;
+        margin-top: -0px;
+        mix-blend-mode: color-burn;
+    }
+
+    #navbar2 .collapse {
+        transition: .5s;
+        background-color: transparent;
+        margin-left: 0px !important;
+        margin-top: 40px;
+    }
+
+    .about1 .collapse .nav-link {
+        color: rgb(81, 81, 81);
+        font-weight: bold;
+    }
+
+    .about-page {
+        padding: 0px 20px;
+        top: 550px;
+        position: absolute;
+        text-align: center;
+        box-shadow: 0 0 5px rgba(14, 12, 9, 0.565);
+    }
+
+    .about-page h2 {
+        text-align: center;
+    }
+
+    .about-page .about-box {
+        padding: 10px;
+        margin: 5px 0px;
+        box-shadow: 0 0 5px;
+    }
+
+
+
+
+
+
+
+
+
+}

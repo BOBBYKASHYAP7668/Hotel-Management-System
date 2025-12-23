@@ -1,0 +1,937 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(94, 91, 91);
+    font-size: 15px;
+    font-style: italic;
+}
+
+body {
+    background: linear-gradient(25deg, #f3f2f2, #ebeae976, #fbfafa);
+}
+
+h2 {
+    text-shadow: 0 0 5px#515150;
+    font-size: 15px;
+    text-align: left;
+    color: rgb(47, 44, 44);
+}
+
+/* ----------------------------------navbar---------------------------------- */
+
+
+.navbar-brand img {
+    width: 100%;
+}
+
+.navbar-toggler img {
+    outline: none;
+    height: 20px;
+    margin-left: 200px;
+}
+
+.collapse {
+    border-radius: 20px;
+    background-color: #6c6a67;
+    margin-left: 10%;
+}
+
+.collapse .navbar-nav .nav-link {
+    margin-left: 20px;
+    color: white;
+    font-size: 15px;
+    transition: .4s;
+
+}
+
+.collapse .navbar-nav .nav-link:hover {
+    /* border-bottom: none; */
+    border-bottom: 2px solid white;
+    /* border-top:2px solid white; */
+    border-radius: 10px;
+}
+
+.collapse .navbar-nav .active {
+    border-bottom: 2px solid white;
+    /* border-top:2px solid white; */
+    border-radius: 10px;
+    transition: .5s;
+}
+
+/* ----------------------------main page---------------------------- */
+.main {
+    box-shadow: 0 0 5px #6d4202;
+    padding: 10px 0px;
+    text-align: center;
+}
+
+.main .carousel-caption .main-heading {
+    color: gold;
+    font-size: 55px;
+    text-shadow: 0 0 5px rgb(2, 0, 7);
+}
+
+.main .main-para {
+    color: rgb(248, 247, 247);
+    font-size: 25px;
+}
+
+.main-btn {
+    border-radius: 10px;
+    text-decoration: none;
+    border: 3px solid rgb(247, 246, 246);
+    padding: 6px 15px;
+    color: rgb(230, 224, 224);
+    transition: .5s;
+}
+
+.main-btn:hover {
+    color: white;
+    background-color: rgb(168, 168, 171);
+}
+
+.carousel-item img {
+    position: relative;
+    height: 300px;
+}
+
+.carousel-item .carousel-image {
+    height: 100px;
+    position: absolute;
+    top: -135px;
+    left: 250px;
+    mix-blend-mode: color-burn;
+}
+
+.carousel-item .main-heading1 {
+    font-size: 55px;
+    text-shadow: 0 0 5px rgb(2, 0, 7);
+    margin-left: 80px;
+}
+
+/* ---------------------------about--------------------------- */
+.about {
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #6d4202;
+}
+
+.about p {
+    text-align: center;
+    margin: 20px 40px;
+}
+
+.about-btn {
+    border-radius: 10px;
+    text-decoration: none;
+    border: 3px solid rgb(247, 246, 246);
+    padding: 6px 15px;
+    color: rgb(236, 5, 5);
+    transition: .5s;
+    margin: 0px 36%;
+    margin-bottom: 10px;
+}
+
+.about-btn:hover {
+    color: white;
+    background-color: rgb(226, 79, 6);
+}
+
+.about-image img {
+    box-shadow: 0 0 20px#6d4202;
+    height: 300px;
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* ---------------------------Services--------------------------- */
+.services {
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #6d4202;
+}
+
+.services p {
+    text-align: center;
+    margin: 20px 40px;
+}
+
+.services-box {
+    padding: 10px 0px;
+    display: flex;
+    width: 100%;
+    box-shadow: 0 0 5px #6d4202;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.services-box .box {
+    padding: 5px;
+    text-align: center;
+    width: 32%;
+    background-color: transparent;
+}
+
+.services-box .box .image {
+    height: 200px;
+    /* border:1px solid #6d420283 ; */
+}
+
+.services-box .box img {
+    height: 195px;
+    box-shadow: 0 0 5px #6d4202;
+}
+
+.services-box .box img:hover {
+    height: 198px;
+}
+
+.services-box .box h2 {
+    text-align: center;
+}
+
+.services-box .box .service-btn {
+    border-radius: 10px;
+    text-decoration: none;
+    border: 3px solid rgb(247, 246, 246);
+    padding: 6px 15px;
+    color: rgb(245, 10, 10);
+    transition: .5s;
+    margin: 0px 30%;
+    margin-bottom: 10px;
+}
+
+.services-box .box .service-btn:hover {
+    color: white;
+    background-color: rgb(240, 9, 9);
+}
+
+/* ---------------------------Room--------------------------- */
+.room {
+    text-align: center;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #6d4202;
+}
+
+.roomp {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.roomp .room1 {
+    padding: 10px;
+    width: 22%;
+    border: 1px solid rgba(239, 187, 16, 0.729);
+    box-shadow: 0 0 15px;
+}
+
+.image-room img {
+    position: relative;
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.room-image-btn {
+    position: absolute;
+    top: 1710px;
+    border: 3px solid white;
+    background-color: rgba(8, 8, 211, 0.44);
+    padding: 3px 15px;
+    color: white;
+    text-decoration: none;
+    /* box-shadow:0 0 5px; */
+}
+
+.room-image-btn:hover {
+    color: rgb(48, 2, 2);
+    border-radius: 20px;
+    background-color: transparent;
+    font-weight: bold;
+}
+
+.roomp .room1 h3 {
+    font-size: 21px;
+    padding: 10px;
+    color: rgb(28, 24, 24);
+}
+
+.dots {
+    background-color: transparent;
+    height: 10px;
+    mix-blend-mode: color-burn;
+}
+
+.d-inline-flex .btn {
+    box-shadow: 0 0 5px;
+    outline: none;
+    /* border: 3px solid rgb(239, 187, 16); */
+    background-color: transparent;
+}
+
+.collapse .card {
+
+    border-radius: 20px;
+    background-color: rgba(181, 157, 109, 0.639) !important;
+
+}
+
+.card-body ul {
+    margin-left: -25px;
+}
+
+.card-body li {
+    color: white;
+    text-align: left;
+    font-size: 9px;
+}
+
+/* -----------------------------food ----------------------------- */
+.food {
+    text-align: center;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #6d4202;
+}
+
+.image-box1 img {
+    width: 100%;
+    box-shadow: 0 0 5px rgba(235, 159, 6, 0.595);
+}
+
+/* -----------------------------client ----------------------------- */
+
+.client {
+    text-align: center;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #6d4202;
+}
+
+/* .item .box img{
+    width:100%;
+} */
+
+/* Testimonial Section */
+
+
+/* Testimonial Card */
+.testimonial .box {
+    background: #ffffff;
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: 0.4s;
+}
+
+.testimonial .box:hover {
+    transform: translateY(-8px);
+}
+
+/* User Image */
+.testimonial .box img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #d4af37;
+    /* golden hotel look */
+    margin-bottom: 15px;
+}
+
+/* Name */
+.testimonial .box h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+/* Role */
+.testimonial .box h5 {
+    font-size: 14px;
+    color: #888;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+/* Review Text */
+.testimonial .box p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Owl dots */
+.testimonial .owl-dots {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.testimonial .owl-dot span {
+    width: 12px;
+    height: 12px;
+    background: #bbb;
+    display: block;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.testimonial .owl-dot.active span {
+    background: #d4af37;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .testimonial .box {
+        padding: 25px 20px;
+    }
+
+    .testimonial .box p {
+        font-size: 14px;
+    }
+}
+
+
+/* ------------------------------scroll card css------------------------------ */
+.testimonial {
+    padding: 10px 0px;
+}
+
+.owl-carousel .item {
+    display: flex;
+    justify-content: center;
+    padding: 0px 15px;
+}
+
+.box {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 25px 20px;
+    text-align: left;
+    /* text left-aligned */
+    max-width: 350px;
+    transition: transform 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+.owl-carousel .item .box {
+    width: 100%;
+}
+
+.text p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.text .user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* spacing between image and name */
+}
+
+/* Custom nav buttons on sides */
+.owl-nav button {
+    display: none !important;
+}
+
+.owl-dots {
+    margin-top: 20px;
+    display: none;
+}
+
+
+
+/* -----------------------------footer----------------------------- */
+footer {
+    padding: 50px 0px;
+    background: linear-gradient(25deg, #f3f2f2, #ebeae976, #fbfafa);
+}
+
+.footer-page p {
+    color: rgb(79, 74, 74);
+
+
+}
+
+.footer-page h2 {
+    font-size: 20px;
+}
+
+.footer-page ul {
+    list-style: none;
+    margin-left: -25px;
+}
+
+.footer-page ul li {
+    color: rgb(79, 74, 74);
+}
+
+.footer-page ul li a {
+    text-decoration: none;
+    color: rgb(79, 74, 74);
+}
+
+.footer-page img {
+    width: 50px;
+    margin: 10px;
+    box-shadow: 0 0 15px #f8f7f6dc;
+    border-radius: 30px;
+    transition: .5s;
+}
+
+.footer-page img:hover {
+    transform: scale(1.1);
+}
+
+footer hr {
+    height: 10px;
+    color: rgb(219, 218, 218);
+}
+
+footer h2 {
+    text-align: center;
+    font-size: 20px;
+}
+
+footer h6 {
+    text-align: center;
+    color: rgb(227, 12, 12);
+    text-shadow: 0 0 5px;
+}
+
+/* -----------------------------------book-room----------------------------------- */
+.room-book {
+    padding: 10px;
+    background: linear-gradient(25deg, #f3f2f2, #ebeae976, #fbfafa);
+    width: 70% !important;
+    box-shadow: 0 0 15px;
+    left: 15%;
+    /* position: absolute; */
+}
+
+.room-book h2 {
+    padding: 130px 0px;
+}
+
+.form-box {
+    box-shadow: 0 0 5px white;
+    width: 65% !important;
+}
+
+.room-book .left label {
+    color: rgb(32, 32, 32);
+}
+
+.room-book .left input {
+    padding: 0px 10px;
+    width: 100%;
+    height: 20px;
+    outline: none;
+    border: 1px solid white;
+    background-color: transparent;
+    box-shadow: 0 0 5px;
+    color: rgba(214, 18, 18, 0.448);
+    border-radius: 5px;
+
+}
+
+.room-book .left select {
+    padding: 0px 10px;
+    height: 20px;
+    box-shadow: 0 0 5px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: rgba(214, 18, 18, 0.448);
+    border-radius: 5px;
+
+}
+
+.book-room-btn {
+    margin: 15px 10px !important;
+    width: 96% !important;
+    outline: none;
+    border: 1px solid white;
+    background-color: transparent;
+    box-shadow: 0 0 5px;
+    color: rgb(216, 76, 76);
+    border-radius: 5px;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* ===================================================================================================================================================== */
+/* -----------------------------booking page----------------------------- */
+#navbar1 {
+    position: relative;
+    height: 600px;
+    background: url("/img/slider/slider1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#navbar1 .navbar-brand {
+    position: absolute;
+    top: 60px;
+    left: 35%;
+}
+
+#navbar1 .navbar-brand img {
+    height: 40%;
+    width: 40%;
+    mix-blend-mode: color-burn;
+}
+
+.booking {
+    width: 50% !important;
+    margin-left: 100px !important;
+}
+
+.booking .collapse {
+    background-color: transparent !important;
+
+}
+
+.booking .collapse .nav-link {
+    color: rgb(81, 81, 81);
+    font-weight: bold;
+}
+
+.booking-form form .box {
+    padding: 0px;
+    height: auto;
+    text-decoration: none;
+    background-color: transparent !important;
+}
+
+.booking-form {
+
+    position: absolute;
+    width: 71% !important;
+    height: 170px;
+    border: 1px solid rgba(255, 170, 0, 0.892);
+    top: 470px;
+    left: 250px;
+    padding: 10px;
+    box-shadow: 0 0 15px rgb(108, 75, 43);
+}
+
+.booking-form form {
+    display: flex !important;
+    /* justify-content: center; */
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.booking-form form .box label {
+    color: white;
+    background-color: transparent !important;
+}
+
+.booking-form form input,
+select {
+    background-color: #2a190161;
+    color: rgb(196, 36, 36);
+    border: 1px solid;
+    width: 100%;
+
+}
+
+.booking-form form .box .form-btn {
+    position: absolute;
+    padding: 2px 10px;
+    right: 40px;
+    top: 130px;
+    background-color: #2a1901;
+
+}
+
+.booking-form form .form-btn:hover {
+    background-color: transparent;
+}
+
+.booking-content {
+    padding: 20px;
+    width: 80% !important;
+    margin: 80px 10% !important;
+    border: 1px solid gray;
+}
+
+.booking-content .booking-box {
+    padding: 10px;
+    box-shadow: 0 0 5px;
+}
+
+.footer-box-booking {
+    position: absolute;
+    padding: 50px 0px;
+    background: linear-gradient(25deg, #f3f2f2, #ebeae976, #fbfafa);
+}
+
+
+/* ================================================================================= */
+/* -----------------------------------about page----------------------------------- */
+#navbar2 {
+    position: relative;
+    height: 600px;
+    background: url("/img/about/bed.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#navbar2 .navbar-brand {
+    position: absolute;
+    top: 70px;
+    left: 40%;
+}
+
+#navbar2 .navbar-brand img {
+    height: 40%;
+    width: 47%;
+    mix-blend-mode: color-burn;
+}
+
+.about-page {
+    width: 70% !important;
+    padding: 0px 20px;
+    left: 15%;
+    top: 550px;
+    position: absolute;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(14, 12, 9, 0.565);
+}
+
+.about-page h2 {
+    text-align: center;
+}
+
+.about-page .about-box {
+    padding: 10px;
+    margin: 5px;
+    box-shadow: 0 0 5px;
+}
+
+.footer-box {
+    margin-top: 750px !important;
+    position: relative;
+    padding: 50px 0px;
+    background: linear-gradient(25deg, #f3f2f2, #ebeae976, #fbfafa);
+}
+
+/* ================================================================================= */
+/* ----------------------------------services-page--------------------------------- */
+#navbar3 {
+    position: relative;
+    height: 400px;
+    background: url("/img/services/services2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#navbar3 .booking .navbar-brand {
+    position: absolute;
+    top: 35px;
+    left: 1%;
+}
+
+#navbar3 .navbar-brand img {
+    height: 10%;
+    width: 10%;
+    mix-blend-mode: color-burn;
+}
+
+.services-page {
+    padding: 0px 20px;
+    position: absolute;
+    margin: 0px 15%;
+    width: 70%;
+    top: 360px;
+    box-shadow: 0 0 15px rgb(215, 181, 86);
+}
+
+.services-page h2 {
+    text-align: center;
+    font-size: 25px;
+}
+
+.services-page .services-box1 {
+    padding: 10px;
+    margin: 5px;
+    box-shadow: 0 0 5px;
+}
+
+.services-box1 h2 {
+    text-align: left;
+}
+
+.footer-box-services {
+    margin-top: 1100px !important;
+    position: relative;
+    padding: 50px 0px;
+    background: linear-gradient(25deg, #f3f2f2, #ebeae976, #fbfafa);
+}
+
+/* ================================================================================= */
+/* ------------------------------------room-page----------------------------------- */
+#navbar4 {
+    position: relative;
+    height: 700px;
+    background: url("/img/rooms/room3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#navbar4 .booking .navbar-brand {
+    position: absolute;
+    top: 220px;
+    left: 44%;
+}
+
+#navbar4 .navbar-brand img {
+    height: 20%;
+    width: 20%;
+    mix-blend-mode: color-burn;
+}
+
+.room-page {
+    padding: 0px 20px;
+    position: absolute;
+    left: 5%;
+    width: 70% !important;
+    margin: 0px 8% !important;
+    top: 650px;
+    box-shadow: 0 0 15px rgb(23, 17, 1);
+}
+
+.room-page h2 {
+    text-align: center;
+    font-size: 50px;
+
+}
+
+.room-box {
+    padding: 10px;
+    margin: 5px;
+    box-shadow: 0 0 5px;
+}
+
+.room-box h2 {
+    font-size: 30px;
+}
+
+.room-box .room-left {
+    margin-left: 50px;
+}
+
+.room-box .room-left h2 {
+    font-size: 20px;
+}
+
+.room-box h2 {
+    text-align: left !important;
+}
+
+.room-image img {
+    width: 100%;
+}
+
+.room-btn {
+    /* position: absolute; */
+    border: 2px solid rgb(250, 184, 184);
+    padding: 3px 15px;
+    margin: 0px 40%;
+    border-radius: 5px;
+    text-decoration: none;
+    color: rgb(226, 17, 17);
+    transition: .4s;
+}
+
+.room-btn:hover {
+    background-color: rgba(192, 129, 78, 0.592);
+    color: white;
+}
+
+.footer-box-room {
+    margin-top: 1430px !important;
+    position: relative;
+    padding: 50px 0px;
+    background: linear-gradient(25deg, #f3f2f2, #ebeae976, #fbfafa);
+}
+
+/* ================================================================================= */
+/* -----------------------------------food-page------------------------------------ */
+#navbar5 {
+    position: relative;
+    height: 650px;
+    background: url("/img/rooms/rest2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#navbar4 .booking .navbar-brand {
+    position: absolute;
+    top: 220px;
+    left: 44%;
+}
+
+#navbar4 .navbar-brand img {
+    height: 20%;
+    width: 20%;
+    mix-blend-mode: color-burn;
+}
+
+.resto-page {
+    padding: 0px 20px;
+    position: absolute;
+    left: 5%;
+    width: 70%;
+    top: 600px;
+    box-shadow: 0 0 15px rgb(23, 17, 1);
+}
+
+.resto-page h2 {
+    text-align: center;
+    font-size: 50px;
+}
+
+.resto-box {
+    padding: 10px;
+    margin: 5px;
+    box-shadow: 0 0 5px;
+}
+
+.resto-box h2 {
+    text-align: left;
+    font-size: 30px;
+}
+
+.footer-box-food {
+    margin-top: 830px !important;
+    position: relative;
+    padding: 50px 0px;
+    background: linear-gradient(25deg, #f3f2f2, #ebeae976, #fbfafa);
+}
+
+#navbar5 .booking .collapse .navbar-nav .nav-link {
+    color: white;
+}
+
+/* ================================================================================= */
+/* ----------------------------------contact-page---------------------------------- */
